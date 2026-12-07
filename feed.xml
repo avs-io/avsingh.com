@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Aditya Vikram Singh</title>
+  <link>https://avsingh.com/</link>
+  <description>I write. When a question won't stay a question, I try to build it.</description>
+  <language>en</language>
+  <atom:link href="https://avsingh.com/feed.xml" rel="self" type="application/rss+xml" />
+  <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>Memory That Survives Stronger Models</title>
+    <link>https://avsingh.com/writing/memory-that-survives-stronger-models/</link>
+    <guid isPermaLink="true">https://avsingh.com/writing/memory-that-survives-stronger-models/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+    <description>What still compounds once intelligence is cheap.</description>
+  </item>
+  <item>
+    <title>The Million-Tendril Problem</title>
+    <link>https://avsingh.com/writing/the-million-tendril-problem/</link>
+    <guid isPermaLink="true">https://avsingh.com/writing/the-million-tendril-problem/</guid>
+    <pubDate>Wed, 18 Nov 2026 09:00:00 +0530</pubDate>
+    <description>A swarm that runs in parallel is not a swarm that learns.</description>
+  </item>
+</channel>
+</rss>
