@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory That Survives Stronger Models · Aditya Vikram Singh</title>
+  <meta name="description" content="What still compounds once intelligence is cheap." />
+  <link rel="canonical" href="https://avsingh.com/writing/memory-that-survives-stronger-models/" />
+  <meta property="og:title" content="Memory That Survives Stronger Models" />
+  <meta property="og:description" content="What still compounds once intelligence is cheap." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://avsingh.com/writing/memory-that-survives-stronger-models/" />
+  <meta property="article:published_time" content="2026-12-07" />
+  <meta property="article:author" content="Aditya Vikram Singh" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Memory That Survives Stronger Models" />
+  <meta name="twitter:description" content="What still compounds once intelligence is cheap." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Memory That Survives Stronger Models",
+    "description": "What still compounds once intelligence is cheap.",
+    "datePublished": "2026-12-07",
+    "author": { "@type": "Person", "name": "Aditya Vikram Singh", "url": "https://avsingh.com/" },
+    "mainEntityOfPage": "https://avsingh.com/writing/memory-that-survives-stronger-models/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#essay">Skip to the essay</a>
+  <main class="page">
+    <header class="essay-head">
+      <a class="back" href="/">Aditya Vikram Singh</a>
+      <p class="label">7 December 2026</p>
+      <h1>Memory That Survives Stronger Models</h1>
+      <p class="essay-dek">What still compounds once intelligence is cheap.</p>
+    </header>
+
+    <article class="essay" id="essay">
+      <p class="lede">Every few months, a new model arrives and makes some piece of somebody's agent stack pointless.</p>
+      <p>I've watched it happen often enough that it now shapes how I build. Say today's model can't quite do a task. You can spend six months building an apparatus around it, retrieval and routers and reflection loops, until it can. Then the next model does the same task on its own, at a fraction of the price, and the apparatus goes out with the old model. Gradient descent over more data, with better post-training on top, is very, very hard to beat from the outside.</p>
+      <p>The cost of intelligence keeps falling. Even if the curve isn't exponential, the slope only points one way. So the question I care about isn't how to squeeze three more points out of today's model. It's what still breaks once intelligence is cheap, and hundreds of agents are reading and writing the same shared state.</p>
+      <p>That's what I spent the last six months on. I built a governed memory runtime, Agent Memory Contracts, with 23 schemas and 852 tests. I ran a live context graph of more than 146,000 pages in daily use. And I ran roughly ten thousand controlled trials across seven memory and coordination mechanisms, with one rule: anything that couldn't beat a plain baseline went.</p>
+      <h2>When experience pays</h2>
+      <p>Sometimes memory pays, and it pays a lot.</p>
+      <p>In ALFWorld, across 274 held-out household tasks and 9,864 episodes, an agent starting clean finished 51.5% of the time. Show it how similar tasks had been done before, and that went to 74.6%. Add plain hints about where things usually are, and it reached 78.2%. That's 26.7 points on tasks it had never seen. The agent had a procedure to follow, and experience gave it a map of the room instead of letting it wander.</p>
+      <p>In 23 clinical-trial cohorts, the right answer often hung on a single disqualifying exception buried in the protocol. Cut the raw notes off at the token budget, and accuracy fell to 13%. Rewrite the prose to fit the same budget, and it came back to 43.5%, which is roughly what making the text fit is worth on its own. Keep the disqualifying fields word for word in a compact packet, and it reached 63.8%, 20.3 points above the fair prose version.</p>
+      <p>That's what people picture when they say agents need memory in production. They're right. It just isn't the whole picture.</p>
+      <h2>When experience hurts</h2>
+      <p>The result that changed how I build came from a frontier model doing open-ended judgment.</p>
+      <p>I asked it to do diligence on a public company. Starting cold, it read the latest earnings call, caught a shift in lease accounting, and scored 50 out of 60. Then I gave a second run of the same model my world model of the industry: links across companies, checks against double counting, prior work on its peers. It scored 36.</p>
+      <p>I traced it back to one line in its brief. A default carried over from earlier work on a peer company had landed in the new analysis. When a colleague hands you their opinion, you know to argue with it if the new numbers look different. When the same opinion arrives as a field already filled in, it stops looking like an opinion. It looks like the form.</p>
+      <p>Not that the history was useless. Given the plain, undigested record, the same model scored 46 and found counterparty detail the cold run had missed. The value was in there. What hurt was inherited judgment arriving with the same weight as primary evidence.</p>
+      <p>This is one company and one test, and I won't pretend otherwise. But I don't see how a stronger model fixes it. A smarter reader of a pre-filled form is still reading a pre-filled form. And once hundreds of agents write into shared state, a stale default doesn't stay in one brief. It travels.</p>
+      <h2>What didn't survive the control</h2>
+      <p>Most agent stacks are full of machinery that has never faced a strong, simple control, which is why so much of it washes out on the next release. I wrote stop rules before each experiment, so nothing I was fond of could survive on fondness alone.</p>
+      <p>I built a miner that read past agent mistakes and turned them into warnings for future runs. It scored 77.4% on held-out ALFWorld tasks. Plain location hints, with no failure mining at all, scored 78.2%. The difference was −0.85 points, with a 95% confidence interval from −3.65 to +1.82. The test couldn't show the miner was worth keeping, so it went.</p>
+      <p>I built a two-hop router to decide which agent needed which clue, across 60 cross-agent scenarios. It scored 78.3%. Plain hybrid retrieval scored 90%. Sending every short message to every agent scored 95%. At that size, the context window simply holds everything, and rationing messages solves a problem the agents don't have. That stops holding once irrelevant facts start pulling other agents off course. In <a href="/writing/the-million-tendril-problem/">a separate pilot</a>, broadcasting one verified fact to 36 pending decisions rescued the 7 that needed it and flipped 10 that didn't. Routing earns its place when the fleet outgrows the window, or when an irrelevant fact starts steering agents who never needed it, and not a day before.</p>
+      <p>Even the question you ask while writing memory down bends what survives. Same model, same 3,774 items from a coding agent's history. Ask whether each item is durable, and it keeps 61.5%. Ask what leaving it out of a handover would cost the next person, and about 2% survive. And the first things to go were strategy and intent, not operational trivia. Leave that unattended, and an organization ends up with an immaculate ledger of small actions and no memory of why anyone took them.</p>
+      <p>Then I asked a separate frontier model to build the strongest controller it could with no learning at all. It came back with five fixed rules. Start fresh. Retrieve by a fixed policy. Follow written conditions for when a result applies. Pick by information gain. Fall back to recent history. Those five rules reproduced most of what gets sold today as cumulative intelligence. That's the bar now, and a learning layer that can't clear it shouldn't ship.</p>
+      <h2>One voice, heard twice</h2>
+      <p>Fleets that share a live graph have a failure you never see in a single-agent demo. I've watched one model's guess loop back through another branch, looking like an independent witness.</p>
+      <p>A single wrong answer, I can trace and argue with. But when the same unchecked claim comes back from a few branches, agreement starts passing for evidence, and you have to walk every branch home before you realize it was one voice all along.</p>
+      <p>The spread has a simple threshold. Say an unverified claim reaches <em>d</em> other agents on average, each accepts it with probability <em>ε</em>, and it stays live in shared state for an average time <em>E</em>[<em>L</em>] before it is checked or expires. When <em>d</em>&nbsp;×&nbsp;<em>ε</em>&nbsp;×&nbsp;<em>E</em>[<em>L</em>] is greater than 1, bad claims copy themselves across the fleet faster than verification can prune them. Every term is a design choice: how far an unchecked claim can travel, what it must pass before it steers another run, and how fast it expires when nothing new confirms it. The mirror failure costs just as much. Once one branch calls a path a dead end, nobody spends compute checking whether it was right.</p>
+      <h2>Keeping a record is not granting it authority</h2>
+      <p>Say my boss tells someone I hate coming into the office.</p>
+      <p>Stored as "Aditya hates the office," it's compact and tidy, and it quietly settles a question nobody asked me. Stored as "on this date, his boss said Aditya hates the office," it's a different thing entirely. That record holds forever, whether I love the office, can't stand it, or change my mind next Tuesday. Anyone acting on it can see who said it, check whether anything newer contradicts it, and decide how much one voice is worth.</p>
+      <p>Keeping a record and granting it the authority to steer the next decision are two separate rights. That separation is the infrastructure I think survives stronger models.</p>
+      <p>Primary sources stay intact and replayable, tagged with who said what, and when. Conclusions carry their lineage and their doubt, so when a source is retracted or superseded, whatever was built on it gets rebuilt or dropped. Across 1,280 deletion questions on 32 synthetic streams, keying every derived record to its exact sources held cleanly: remove a source, and what depended on it recomputed or dropped. Even then, pre-digesting the record still carried a cost. The dependency-keyed summaries trailed reranked surviving raw text by 5.7 points (0.550 against 0.607), because the summaries smoothed over the details needed for multi-hop joins.</p>
+      <p>Where there's a hard verifier, a proof checker, a test suite, an ALFWorld room where the task either finishes or doesn't, experience earns authority fast, because reality grades the next move. In open-ended judgment, nothing grades the call. There, history earns a place in view, as reference, without filling in the decision.</p>
+      <p>Cheap intelligence will eat the clever memory tricks built to patch last year's model. It can't eat an organization's live state, the record of who said what, or the rules for what a piece of history is allowed to change, because none of that lives in the weights. So the analyst reading a fresh earnings call should have every prior peer note one click away, and the lease-accounting field still blank.</p>
+
+      <footer class="colophon">
+        <p>The full comparisons and plots are in the <a href="https://wakingmatter.com/notes/agent-memory/">four-page technical note</a>, and the schema runtime is open source as <a href="https://github.com/avs-io/agent-memory-contracts">Agent Memory Contracts</a>.</p>
+        <p>First published 7 December 2026. The original is this page.</p>
+        <p>Also read <a href="/writing/the-million-tendril-problem/"><em>The Million-Tendril Problem</em></a></p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
