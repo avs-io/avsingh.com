@@ -70,7 +70,7 @@ a:focus-visible {
   font-variant: small-caps;
   font-variant-caps: all-small-caps;
   letter-spacing: 0.11em;
-  font-size: 0.78rem;
+  font-size: 0.86rem;
   font-weight: 500;
   color: var(--mute);
 }
@@ -174,8 +174,8 @@ a:focus-visible {
 }
 
 .essay { margin-top: 2.3rem; }
-.essay a { text-decoration: none; }
-.essay a:hover { text-decoration: underline; }
+.essay a { text-decoration-color: #b8a78e; text-decoration-thickness: 1.5px; }
+.essay a:hover { text-decoration-color: currentColor; }
 .invite a { text-decoration: underline; }
 .home-head + .lede-block a { white-space: nowrap; }
 
