@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /variant-a/
-Disallow: /variant-b/
-Disallow: /references/
-Disallow: /screenshots/
 
-Sitemap: https://avsingh.com/sitemap.xml
+Sitemap: https://avsingh.com/sitemap-index.xml

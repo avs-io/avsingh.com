@@ -1,148 +1,309 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Million-Tendril Problem · Aditya Vikram Singh</title>
-  <meta name="description" content="A swarm that runs in parallel is not a swarm that learns. Building a combined mind from a person and a large AI swarm, and why its experience does not compound yet." />
-  <link rel="canonical" href="https://avsingh.com/writing/the-million-tendril-problem/" />
-  <meta property="og:title" content="The Million-Tendril Problem" />
-  <meta property="og:description" content="A swarm that runs in parallel is not a swarm that learns." />
-  <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://avsingh.com/writing/the-million-tendril-problem/" />
-  <meta property="og:image" content="https://avsingh.com/images/tendril-cover.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="800" />
-  <meta property="og:site_name" content="Aditya Vikram Singh" />
-  <meta property="article:published_time" content="2026-11-18" />
-  <meta property="article:author" content="Aditya Vikram Singh" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="The Million-Tendril Problem" />
-  <meta name="twitter:description" content="A swarm that runs in parallel is not a swarm that learns." />
-  <meta name="twitter:image" content="https://avsingh.com/images/tendril-cover.jpg" />
-  <link rel="alternate" type="application/rss+xml" title="Aditya Vikram Singh" href="/feed.xml" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "The Million-Tendril Problem",
-    "description": "A swarm that runs in parallel is not a swarm that learns. Building a combined mind from a person and a large AI swarm, and why its experience does not compound yet.",
-    "datePublished": "2026-11-18",
-    "author": {
-      "@type": "Person",
-      "name": "Aditya Vikram Singh",
-      "url": "https://avsingh.com/",
-      "sameAs": [
-        "https://adityavikramsingh8.substack.com",
-        "https://www.linkedin.com/in/-aditya-vikram-singh/",
-        "https://wakingmatter.com"
-      ]
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://avsingh.com/writing/the-million-tendril-problem/"
-    },
-    "image": "https://avsingh.com/images/tendril-cover.jpg",
-    "dateModified": "2026-11-18",
-    "publisher": {
-      "@type": "Person",
-      "name": "Aditya Vikram Singh",
-      "url": "https://avsingh.com/",
-      "sameAs": [
-        "https://adityavikramsingh8.substack.com",
-        "https://www.linkedin.com/in/-aditya-vikram-singh/",
-        "https://wakingmatter.com"
-      ]
-    },
-    "inLanguage": "en"
-  }
-  </script>
-</head>
-<body>
-  <a class="skip" href="#essay">Skip to the essay</a>
-  <main class="page">
-    <header class="essay-head">
-      <a class="back" href="/">Aditya Vikram Singh</a>
-      <p class="label">18 November 2026</p>
-      <h1>The <span class="keep">Million-Tendril</span> Problem</h1>
-      <p class="essay-dek">A swarm that runs in parallel is not a swarm that learns.</p>
-    </header>
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>The Million-Tendril Problem · avsingh.com</title><meta name="description" content="How a finding in one branch of a swarm could reach the one branch that needs it, in words neither of them shares, at a price the swarm can afford."><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://avsingh.com/the-million-tendril-problem/"><meta property="og:title" content="The Million-Tendril Problem · avsingh.com"><meta property="og:description" content="How a finding in one branch of a swarm could reach the one branch that needs it, in words neither of them shares, at a price the swarm can afford."><meta property="og:type" content="article"><meta property="og:url" content="https://avsingh.com/the-million-tendril-problem/"><meta property="og:image" content="https://avsingh.com/og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The Million-Tendril Problem · avsingh.com"><meta name="twitter:description" content="How a finding in one branch of a swarm could reach the one branch that needs it, in words neither of them shares, at a price the swarm can afford."><meta name="twitter:image" content="https://avsingh.com/og-default.png"><link rel="alternate" type="application/rss+xml" title="avsingh.com RSS" href="/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://avsingh.com/#person","name":"Aditya Vikram Singh","url":"https://avsingh.com/","sameAs":["https://adityavikramsingh8.substack.com","https://www.linkedin.com/in/-aditya-vikram-singh/","https://wakingmatter.com"]},{"@type":"Article","headline":"The Million-Tendril Problem","description":"How a finding in one branch of a swarm could reach the one branch that needs it, in words neither of them shares, at a price the swarm can afford.","image":"https://avsingh.com/og-default.png","mainEntityOfPage":"https://avsingh.com/the-million-tendril-problem/","author":{"@id":"https://avsingh.com/#person"},"inLanguage":"en"}]}</script><script>
+      (function () {
+        try {
+          const saved = localStorage.getItem('avs-theme');
+          if (saved === 'paper') document.documentElement.setAttribute('data-theme', 'paper');
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.DctxE72T.css">
+<style>.mini-plate[data-astro-cid-opwp7obv]{background:var(--bg-chart);border:1px solid var(--grid-line);padding:.65rem}.mini-plate-svg[data-astro-cid-opwp7obv]{width:100%;height:auto;display:block}.mini-plate-caption[data-astro-cid-opwp7obv]{margin-top:.45rem;padding-top:.45rem;border-top:1px solid var(--grid-line);font-family:var(--font-mono);font-size:.76rem;color:var(--ink-muted);display:flex;justify-content:space-between;gap:.5rem}
+</style></head> <body> <a class="skip-link" href="#main-content">Skip to content</a> <header class="site-header"> <div class="header-inner"> <a href="/" class="brand-mark" aria-label="avsingh.com home"> <svg viewBox="0 0 36 36" fill="none" aria-hidden="true"> <circle cx="18" cy="18" r="14.5" stroke="currentColor" stroke-opacity="0.32" stroke-width="0.9"></circle> <circle cx="18" cy="18" r="9" stroke="var(--accent-bright)" stroke-opacity="0.55" stroke-width="0.75"></circle> <path d="M18 2.5 L20.1 15.9 L33.5 18 L20.1 20.1 L18 33.5 L15.9 20.1 L2.5 18 L15.9 15.9 Z" fill="currentColor"></path> <path d="M8.5 8.5 L16.8 16.8 M27.5 8.5 L19.2 16.8 M27.5 27.5 L19.2 19.2 M8.5 27.5 L16.8 19.2" stroke="currentColor" stroke-opacity="0.65" stroke-width="0.9"></path> <circle cx="18" cy="18" r="1.9" fill="var(--accent-bright)"></circle> </svg> <span class="brand-name">avsingh.com</span> </a> <nav class="site-nav" aria-label="Primary"> <a href="/#atlas" class="nav-link nav-hide-sm">Atlas</a> <a href="/#catalog" class="nav-link nav-hide-sm">Essays</a> <a href="/open-questions/" class="nav-link">Open Questions</a> <button type="button" class="nav-btn nav-search-btn" data-open-search aria-label="Search garden (shortcut /)"> <span>Search</span> <span class="kbd-slash" aria-hidden="true">/</span> </button> <button type="button" class="polarity-btn" id="polarity-toggle" aria-label="Paper theme" aria-pressed="false">
+Paper
+</button> </nav> </div> </header> <main id="main-content">  <div class="plate-shell"> <article class="essay-article"> <header class="essay-header"> <h1 class="essay-title">The Million-Tendril Problem</h1> <p class="essay-subtitle">How a finding in one branch of a swarm could reach the one branch that needs it, in words neither of them shares, at a price the swarm can afford.</p> <div class="essay-meta-bar"> <div class="meta-group"> <span>IV.08</span> <span class="meta-sep" aria-hidden="true">/</span> <span>Engine &amp; Horizon</span> <span class="meta-sep" aria-hidden="true">/</span> <span class="meta-lane">Essay</span> </div> <div class="meta-group"> <span>Swarms</span> <span class="meta-sep" aria-hidden="true">/</span> <span>2026-12-05</span> <span class="meta-sep" aria-hidden="true">/</span> <span>7 min</span> </div> </div> </header> <div class="prose"> <p>A billing worker in one of my swarms was shown its own code. The code charged 67 credits for a transaction the ledger priced at 39. It had two chances to fix it, and it kept the bug.</p>
+<p>That happened in November, next to two other things my swarms did that I still think about. A manuscript audit checked 1,162 claims and reran zero models, and a router carried “zero reruns” to the one worker who didn’t need it, who promptly withdrew a certification that had been correct, while the worker about to call the audit an independent replication heard nothing at all. And a broadcast of one verified measurement to 36 pending decisions rescued the 7 that depended on it and flipped 10 that had nothing to do with it. I have been trying ever since to say what the router should have been.</p>
+<p>What I want is one person thinking with a very large swarm of AI trajectories, hundreds of thousands of threads, each one off testing where some idea leads, the dead ends falling away and whatever survives coming back into the next thought before the person has finished the sentence. What gets called a swarm today is mostly map-reduce with a bigger bill: children report up, a parent averages, and the only thing that ever travels sideways is the invoice. But in a big search the consequences worth having almost all run sideways. One branch, deep in its own problem, finds out that a supplier reports tonnes of ore where every other source reports tonnes of metal. Another branch is three steps into a pricing decision that rests on exactly that number, and has no idea there is anything to look for. They share no task, no tree, no words. You can’t write a query for a blind spot you don’t know you have.</p>
+<h2 id="a-trillion-handshakes">A trillion handshakes</h2>
+<p>The first fix everyone reaches for is to let every tendril see every other. With n tendrils that is n² comparisons a step, and at a million tendrils it comes to a trillion handshakes before anyone has had a single thought. Then multiply by every person running a swarm of their own.</p>
+<p>And the bill isn’t even the worst of it. The broadcast pilot could afford to tell everyone, and it broke ten decisions to save seven. At small scale broadcast is hard to beat, I’ll grant it that much: across 60 cross-agent scenarios, sending every short message to every agent scored 95%, well ahead of my own two-hop router at 78.3%, because the messages fit in the window and rationing them solved a problem the agents didn’t have. Routing earns its keep once the fleet outgrows the window, or once an irrelevant fact starts steering agents who never needed it. A million tendrils is past both lines by several orders of magnitude.</p>
+<p>So the design starts from silence, and a message has to buy its way into a mind.</p>
+<h2 id="four-kinds-of-touch">Four kinds of touch</h2>
+<p>What gets sent has a type, and the types travel differently.</p>
+<p>A win is a partial solution someone else can run, an existence proof: here is one thing that works. A cut is the opposite kind of claim, a region of the search shown to be empty, with the evidence attached: nothing in here works, and this is why. A nudge is a softer cut, the tendril equivalent of leaning over a partition to say it tried this its own way, it failed, and maybe it won’t fail for you. A merge is two branches whose halves complete each other, the one case where the right move is to introduce them and get out of the way.</p>
+<p>Wins belong where work gets executed. My worry, which nobody has measured yet, me included, is that wins fed into proposal pull every proposer toward the answer already found, until the swarm quietly stops exploring. Cuts belong in proposal, because knowing where not to look widens the search for everyone. And no cut is permanent, since the tendril that declared a dead end may only have been weaker than the one that comes after it, which is why I keep <a href="/what-did-this-experience-earn/">dead ends stamped with the model that failed them</a> instead of writing them off.</p>
+<h2 id="have-meets-need">Have meets need</h2>
+<p>Typing says what to send and nothing about where. Similarity search fails here by construction, because the ore branch and the pricing branch don’t use the same words. In my routing pilot a keyword router got 25 of 36 decisions right, and a router told the right recipients in advance got 26. Keyword matching works when both sides already share a vocabulary, which is exactly when you didn’t need a router in the first place.</p>
+<p>What the two branches share is complementarity. One holds something of a certain shape, a finding that changes what a number means. The other needs something of that shape, an open variable its decision is waiting on. So the thing to index about a branch is what it is waiting for, its open ports, each written down as the variable, the decision that hangs on it, and the kind of evidence that would move it. A finding advertises which variables it touches. When a have and a need touch the same variable they meet, and nobody had to read anybody else’s transcript.</p>
+<p>I don’t have this working at scale, and the hard part has a name. It is the shared address: a description of what a finding would change that two strangers can compute on their own, in their own vocabularies, and still land on the same coordinate. Get that, and the matching itself turns cheap.</p>
+<p>There is an old reason to think it can. Termites boring through a beam from opposite ends don’t each chew the whole length; they meet somewhere in the middle. Search works the same way. With branching factor b and depth D, digging from one side costs on the order of b^D. Dig from both ends at once, the need searching toward the have while the have searches toward the need, and each side only goes halfway, roughly 2 · b^(D/2) in all. At b = 10 and D = 8, that is a hundred million steps against twenty thousand.</p>
+<h2 id="silence-by-default">Silence by default</h2>
+<p>Even a perfect router can drown a mind if it hands over everything it finds. So every message gets priced before it goes, with the tool decision theorists built for exactly this in the early 1960s, the expected value of sample information: how likely is this to change what the receiver does, and what is that change worth? For almost every pair of tendrils, almost all of the time, the answer is zero, because the message wouldn’t move anyone’s next action. The router’s default output is nothing.</p>
+<p>The same gate protects the one mind sitting at the root of the swarm, the person whose half-finished question started all of it. A partner that interrupts you with everything it found is a slot machine with a vocabulary. I want one that speaks up only when it would change what I do next.</p>
+<h2 id="delivery-is-half-the-job">Delivery is half the job</h2>
+<p>Which brings me back to the billing worker. The finding arrived. It was about the worker’s own output. Nothing changed.</p>
+<p>Most of what I read about swarms stops at delivery: raise the retrieval score, widen the window, paste the fact into the prompt. Getting a fact into an agent’s context and getting it into the agent’s thinking are two separate jobs, and so far I have only watched the first one work. My best guess at the second is to stop delivering findings as background and start delivering them as a question aimed at the receiver’s own next move: your next step charges 67, the ledger says 39, which one is wrong? Unlike a paragraph, a question about your own next move sits in the way until somebody answers it, even if the answer is “the ledger”. I haven’t shown this works yet. It is the next thing I am testing.</p>
+<h2 id="what-a-stronger-model-doesnt-fix">What a stronger model doesn’t fix</h2>
+<p>Every model release makes the individual tendril smarter, a better reader, a better judge of whatever check lands in front of it. None of that tells it which of a million strangers is holding the fact it needs. Who needs what, right now, across a live swarm, doesn’t live in anybody’s weights; it lives in the state of the swarm, and it changes by the second. Stronger models make better receivers, and somebody still has to build the post office.</p>
+<p>Somewhere in a swarm tonight a branch will find out that a supplier has been reporting ore instead of metal. I want the one branch three steps into a decision resting on that number to hear about it before morning, and I want the other nine hundred and ninety-nine thousand, nine hundred and ninety-eight to be left alone with their work.</p> </div> <section class="crosslinks-panel" aria-label="Generative connections"> <div class="crosslinks-group"> <h3>Where This Leads</h3> <ul class="crosslinks-list"> <li class="crosslink-item"> <a href="/what-did-this-experience-earn/" class="crosslink-anchor"> <span class="crosslink-title"> IV.09 · What Did This Experience Earn the Right to Change? </span> <p class="crosslink-why">Which experience gets to steer a decision, and how a dead end is kept for the stronger model that might reopen it.</p> </a> </li><li class="crosslink-item"> <a href="/the-cyborg-transition-starts-in-software/" class="crosslink-anchor"> <span class="crosslink-title"> III.07 · The Cyborg Transition Starts in Software </span> <p class="crosslink-why">The person at the root of the swarm needs the same silence by default that the tendrils do.</p> </a> </li> </ul> </div> </section> <nav class="spine-pager" aria-label="Adjacent pieces in the spine"> <div> <a href="/the-cyborg-transition-starts-in-software/" class="pager-link prev"> <span class="pager-dir">← Previous (III.07)</span> <span class="pager-title">The Cyborg Transition Starts in Software</span> </a> </div> <div> <a href="/what-did-this-experience-earn/" class="pager-link next"> <span class="pager-dir">Next (IV.09) →</span> <span class="pager-title">What Did This Experience Earn the Right to Change?</span> </a> </div> </nav> </article> <aside class="essay-margin" aria-label="Plate location and margin notes"> <div class="margin-block"> <h2 class="margin-heading">Plate Position</h2> <div class="mini-plate" id="mini-plate" data-astro-cid-opwp7obv> <svg viewBox="70 24 580 416" class="mini-plate-svg" role="group" aria-label="Position of The Million-Tendril Problem with 2 linked objects" data-astro-cid-opwp7obv> <circle cx="360" cy="234" r="192" fill="none" stroke="var(--grid-line)" stroke-width="1.2" data-astro-cid-opwp7obv></circle> <circle cx="360" cy="234" r="118" fill="none" stroke="var(--grid-line)" stroke-width="1" data-astro-cid-opwp7obv></circle> <line x1="150" y1="234" x2="570" y2="234" stroke="var(--grid-line)" stroke-width="1" data-astro-cid-opwp7obv></line> <line x1="360" y1="36" x2="360" y2="432" stroke="var(--grid-line)" stroke-width="1" data-astro-cid-opwp7obv></line> <!-- Faint background atlas spine for spatial orientation --> <line x1="248" y1="96" x2="452" y2="222" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="248" y1="96" x2="328" y2="368" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="386" y1="102" x2="492" y2="148" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="386" y1="102" x2="344" y2="256" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="492" y1="148" x2="526" y2="236" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="492" y1="148" x2="468" y2="320" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="526" y1="236" x2="468" y2="320" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="452" y1="222" x2="526" y2="236" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="452" y1="222" x2="328" y2="368" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="184" y1="214" x2="232" y2="306" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="232" y1="306" x2="344" y2="256" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="344" y1="256" x2="492" y2="148" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="344" y1="256" x2="468" y2="320" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="328" y1="368" x2="344" y2="256" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="328" y1="368" x2="184" y2="214" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="468" y1="320" x2="420" y2="398" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line><line x1="328" y1="368" x2="420" y2="398" stroke="var(--star-bone)" stroke-opacity="0.14" stroke-width="1" data-astro-cid-opwp7obv></line> <!-- Exact essay cross-link rays (solid vermilion = Where This Leads; dashed bone = Sharpened By) --> <line x1="344" y1="256" x2="468" y2="320" stroke="var(--accent-bright)" stroke-opacity="0.9" stroke-width="2.2" stroke-dasharray="none" data-astro-cid-opwp7obv></line><line x1="344" y1="256" x2="232" y2="306" stroke="var(--accent-bright)" stroke-opacity="0.9" stroke-width="2.2" stroke-dasharray="none" data-astro-cid-opwp7obv></line> <g transform="translate(344, 256)" data-astro-cid-opwp7obv> <circle cx="0" cy="0" r="22" fill="none" stroke="var(--accent-bright)" stroke-width="1.8" data-astro-cid-opwp7obv></circle> <line x1="-30" y1="0" x2="-15" y2="0" stroke="var(--accent-bright)" stroke-width="1.6" data-astro-cid-opwp7obv></line> <line x1="15" y1="0" x2="30" y2="0" stroke="var(--accent-bright)" stroke-width="1.6" data-astro-cid-opwp7obv></line> <line x1="0" y1="-30" x2="0" y2="-15" stroke="var(--accent-bright)" stroke-width="1.6" data-astro-cid-opwp7obv></line> <line x1="0" y1="15" x2="0" y2="30" stroke="var(--accent-bright)" stroke-width="1.6" data-astro-cid-opwp7obv></line> </g> <a href="/a-world-i-cannot-fathom/" class="mini-star-link" data-mini-label="I.01 A World I Cannot Fathom" aria-label="Go to I.01 A World I Cannot Fathom" data-astro-cid-opwp7obv> <circle cx="248" cy="96" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="248" cy="96" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>I.01 · A World I Cannot Fathom</title> </a><a href="/folded-briefly-into-eyes/" class="mini-star-link" data-mini-label="I.02 Folded Briefly Into Eyes" aria-label="Go to I.02 Folded Briefly Into Eyes" data-astro-cid-opwp7obv> <circle cx="386" cy="102" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="386" cy="102" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>I.02 · Folded Briefly Into Eyes</title> </a><a href="/two-grammars-one-breath/" class="mini-star-link" data-mini-label="I.03 Two Grammars" aria-label="Go to I.03 Two Grammars, One Breath" data-astro-cid-opwp7obv> <circle cx="492" cy="148" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="492" cy="148" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>I.03 · Two Grammars, One Breath</title> </a><a href="/kernels-of-the-grand-code/" class="mini-star-link" data-mini-label="II.04 Kernels of the Grand Code" aria-label="Go to II.04 Kernels of the Grand Code" data-astro-cid-opwp7obv> <circle cx="526" cy="236" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="526" cy="236" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>II.04 · Kernels of the Grand Code</title> </a><a href="/within-it-and-without/" class="mini-star-link" data-mini-label="II.05 Within It &#38; Without" aria-label="Go to II.05 Within It and Without" data-astro-cid-opwp7obv> <circle cx="452" cy="222" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="452" cy="222" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>II.05 · Within It and Without</title> </a><a href="/the-brilliant-stranger/" class="mini-star-link" data-mini-label="III.06 The Brilliant Stranger" aria-label="Go to III.06 The Brilliant Stranger" data-astro-cid-opwp7obv> <circle cx="184" cy="214" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="184" cy="214" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>III.06 · The Brilliant Stranger</title> </a><a href="/the-cyborg-transition-starts-in-software/" class="mini-star-link" data-mini-label="III.07 Cyborg in Software" aria-label="Go to III.07 The Cyborg Transition Starts in Software" data-astro-cid-opwp7obv> <circle cx="232" cy="306" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="232" cy="306" r="7" fill="var(--star-bone)" fill-opacity="0.92" data-astro-cid-opwp7obv></circle> <title>III.07 · The Cyborg Transition Starts in Software</title> </a><a href="/the-million-tendril-problem/" class="mini-star-link" data-mini-label="IV.08 Million-Tendril Problem" aria-label="Go to IV.08 The Million-Tendril Problem" data-astro-cid-opwp7obv> <circle cx="344" cy="256" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="344" cy="256" r="9.5" fill="var(--accent-bright)" fill-opacity="1" data-astro-cid-opwp7obv></circle> <title>IV.08 · The Million-Tendril Problem</title> </a><a href="/what-did-this-experience-earn/" class="mini-star-link" data-mini-label="IV.09 What Experience Earned" aria-label="Go to IV.09 What Did This Experience Earn the Right to Change?" data-astro-cid-opwp7obv> <circle cx="468" cy="320" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="468" cy="320" r="7" fill="var(--star-bone)" fill-opacity="0.92" data-astro-cid-opwp7obv></circle> <title>IV.09 · What Did This Experience Earn the Right to Change?</title> </a><a href="/the-final-question/" class="mini-star-link" data-mini-label="IV.10 The Final Question" aria-label="Go to IV.10 The Final Question" data-astro-cid-opwp7obv> <circle cx="328" cy="368" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="328" cy="368" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>IV.10 · The Final Question</title> </a><a href="/open-questions/" class="mini-star-link" data-mini-label="IV.11 Open Questions" aria-label="Go to IV.11 Open Questions (In the Face of Infinity)" data-astro-cid-opwp7obv> <circle cx="420" cy="398" r="18" fill="transparent" data-astro-cid-opwp7obv></circle> <circle cx="420" cy="398" r="4.2" fill="var(--star-bone)" fill-opacity="0.34" data-astro-cid-opwp7obv></circle> <title>IV.11 · Open Questions (In the Face of Infinity)</title> </a> </svg> <div class="mini-plate-caption" data-astro-cid-opwp7obv> <span class="tabular" data-astro-cid-opwp7obv>IV.08</span> <span id="mini-plate-readout" data-default="2 linked objects" data-astro-cid-opwp7obv>2 linked objects</span> </div> </div> <script>
+  (function () {
+    const out = document.getElementById('mini-plate-readout');
+    if (!out) return;
+    const def = out.getAttribute('data-default') || '';
+    document.querySelectorAll('.mini-star-link').forEach((a) => {
+      const lbl = a.getAttribute('data-mini-label') || def;
+      a.addEventListener('mouseenter', () => { out.textContent = lbl; });
+      a.addEventListener('focus', () => { out.textContent = lbl; });
+      a.addEventListener('mouseleave', () => { out.textContent = def; });
+      a.addEventListener('blur', () => { out.textContent = def; });
+    });
+  })();
+</script>  </div>  </aside> </div> <script>(function(){const slug = "the-million-tendril-problem";
+const title = "The Million-Tendril Problem";
+const coord = "IV.08";
 
-    <article class="essay" id="essay">
-      <p class="lede">A few months ago, in <a href="https://adityavikramsingh8.substack.com/p/the-universe-is-not-a-machine-its"><em>The Universe Is Not a Machine. It's a Mirror.</em></a>, I wrote about what happens when you take the observer problem seriously. Cosmology, consciousness and computation stop being three subjects and become one question.</p>
-      <p>Once you take that question seriously, you can't stay in philosophy. You end up trying to build it.</p>
-      <p>That is what I have been doing full-time at <a href="https://wakingmatter.com">Waking Matter</a>. Stated without hedging, the long-term ambition is a combined mind: a person, and a very large swarm of AI trajectories, thinking together and compounding.</p>
+    try {
+      localStorage.setItem('avs-last-read', JSON.stringify({ slug, title, coord }));
+    } catch (e) {}
+  })();</script>  </main> <footer class="site-footer"> <div class="footer-inner"> <div> <span class="footer-principle">Separating standing from authority: what is held from what is allowed to act.</span> </div> <div class="footer-links"> <a href="/a-world-i-cannot-fathom/">2015 Poem</a> <a href="/open-questions/">Open Questions</a> <a href="https://wakingmatter.com/notes/agent-memory/" target="_blank" rel="noopener">WM-TN-01</a> <a href="https://github.com/avs-io/agent-memory-contracts" target="_blank" rel="noopener">GitHub</a> <a href="/rss.xml">RSS</a> </div> </div> </footer> <div class="search-backdrop" id="search-modal" data-open="false" role="dialog" aria-modal="true" aria-label="Search garden"> <div class="search-dialog" id="search-dialog"> <div class="search-input-row"> <input id="search-input" class="search-input" type="search" placeholder="Search essays, concepts, or open questions..." autocomplete="off" aria-label="Search essays, concepts, or open questions"> <button type="button" class="search-close" id="search-close" aria-label="Close search">ESC</button> </div> <ul class="search-results" id="search-results" aria-label="Search results"></ul> <div class="search-footer"> <span id="search-status" aria-live="polite">Loading index...</span> <span class="search-hints">↑↓ navigate · ↵ open · Esc close</span> </div> </div> </div> <script>
+  (function () {
+    const modal = document.getElementById('search-modal');
+    const dialog = document.getElementById('search-dialog');
+    const input = document.getElementById('search-input');
+    const list = document.getElementById('search-results');
+    const statusEl = document.getElementById('search-status');
+    const closeBtn = document.getElementById('search-close');
+    const background = document.querySelectorAll('body > :is(header, main, footer, .skip-link)');
+    let items = null;
+    let loading = false;
+    let activeIdx = 0;
+    let currentMatches = [];
+    let lastFocused = null;
 
-      <figure class="plate">
-        <img src="/images/tendril-cover.jpg" width="1200" height="800" alt="Black ink in water on warm paper. Fine filaments branch and mostly end. One filament crosses a gap and touches a separate branch." />
-        <figcaption>Most of them end. One crosses.</figcaption>
-      </figure>
+    function fold(str) {
+      return (str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
 
-      <p>The picture I work from is ordinary. You are in the middle of something hard. Halfway through a thought, you wonder whether some property could be used another way. A real thinking partner would, before you finished the sentence, send out thousands of exploratory threads. I call them tendrils. Each one tests where its idea leads. The dead ends drop. What survives comes back into the next thought.</p>
-      <p>People are running swarms. Hundreds of agents, a search over branches, the logs poured into a shared database, and the result called collective intelligence. Most of what I have seen is stateless map-reduce with a bigger API bill. Each agent works alone, reports a score up the chain, and forgets. Tomorrow's run starts from zero.</p>
-      <p>The question I actually want answered is narrower than the ambition. When one tendril encounters a state, how does that update the priors of another tendril that does not share the same tree?</p>
+    function escapeHtml(s) {
+      return (s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
 
-      <h2>A finding went to the wrong worker</h2>
-      <p>In one of our runs, a manuscript audit checked 1,162 claims and reran zero models. The second fact is the one that matters, and it is easy to miss if you are not the worker who needs it.</p>
-      <p>One worker was about to certify that more than a thousand claims had been checked. Another was about to call the audit an independent replication. A router picked up "zero reruns" and handed it to the first worker, who withdrew a certification that had been right. The second worker, the one the fact would have changed, never saw it.</p>
-      <p>Same finding. The words overlapped just enough to look like a match, and the consequence ran the other way.</p>
+    async function ensureIndex() {
+      if (items) return items;
+      if (loading) return [];
+      loading = true;
+      try {
+        const res = await fetch('/search-index.json');
+        const raw = await res.json();
+        items = raw.map((it) => ({
+          ...it,
+          foldedHay: fold(`${it.coord} ${it.title} ${it.subtitle} ${it.status} ${it.lane} ${it.body}`),
+          foldedBody: fold(it.body),
+        }));
+      } catch (e) {
+        items = [];
+      } finally {
+        loading = false;
+      }
+      return items;
+    }
 
-      <figure class="plate">
-        <svg viewBox="0 0 720 280" role="img" aria-labelledby="fig1title">
-          <title id="fig1title">The finding reached the worker who did not need it</title>
-          <g fill="#1c1915" font-family="Source Serif 4, Iowan Old Style, Palatino, serif">
-            <text x="360" y="28" text-anchor="middle" font-size="20" font-weight="500">1,162 claims checked</text>
-            <text x="360" y="54" text-anchor="middle" font-size="20" font-weight="500">0 models rerun</text>
-          </g>
-          <path d="M338 68 C300 110, 118 112, 108 168" fill="none" stroke="#1c1915" stroke-width="1.35" />
-          <circle cx="108" cy="172" r="2.4" fill="#1c1915" />
-          <path d="M382 68 C460 108, 540 128, 575 168" fill="none" stroke="#b7ad9f" stroke-width="1.25" stroke-dasharray="2.2 4.2" />
-          <g font-family="Source Serif 4, Iowan Old Style, Palatino, serif">
-            <text x="36" y="206" font-size="17" font-weight="500" fill="#1c1915">Certifying the count</text>
-            <text x="36" y="230" font-size="14.5" fill="#6e665c">received "0 reruns"</text>
-            <text x="36" y="250" font-size="14.5" fill="#6e665c">withdrew a correct certification</text>
-            <text x="400" y="206" font-size="17" font-weight="500" fill="#1c1915">About to call it a replication</text>
-            <text x="400" y="230" font-size="14.5" fill="#6e665c">received nothing</text>
-          </g>
-        </svg>
-        <figcaption>One run. The finding reached the worker who did not need it.</figcaption>
-      </figure>
+    function buildSnippet(it, tokens) {
+      if (!tokens.length) return escapeHtml(it.subtitle);
+      const body = it.body || '';
+      const fBody = it.foldedBody || '';
+      let pos = -1;
+      for (const tok of tokens) {
+        const idx = fBody.indexOf(tok);
+        if (idx !== -1 && (pos === -1 || idx < pos)) pos = idx;
+      }
+      if (pos === -1) return escapeHtml(it.subtitle);
+      const start = Math.max(0, pos - 52);
+      const end = Math.min(body.length, pos + 115);
+      let slice = body.slice(start, end).trim();
+      if (start > 0) slice = '...' + slice;
+      if (end < body.length) slice = slice + '...';
 
-      <p>This is the ordinary case. Discovery does not stay inside the branch where it happens. One tendril, off on its own problem, notices that a timestamp records when the data was collected, not when the event happened. Another tendril is three steps into a decision that depends on that timestamp, and is calling it when the outage started. They do not share a task, a search tree, or a vocabulary.</p>
-      <p>The second tendril cannot search for the fact. It does not know there is anything to search for. You cannot write a query for a blind spot you do not know you have.</p>
+      // Highlight token matches safely using folded index mapping
+      const foldedSlice = fold(slice);
+      const ranges = [];
+      tokens.forEach((tok) => {
+        if (!tok) return;
+        let from = 0;
+        while (true) {
+          const hit = foldedSlice.indexOf(tok, from);
+          if (hit === -1) break;
+          ranges.push([hit, hit + tok.length]);
+          from = hit + tok.length;
+        }
+      });
+      if (!ranges.length) return escapeHtml(slice);
+      ranges.sort((a, b) => a[0] - b[0]);
+      const merged = [ranges[0]];
+      for (let i = 1; i < ranges.length; i++) {
+        const prev = merged[merged.length - 1];
+        if (ranges[i][0] <= prev[1]) prev[1] = Math.max(prev[1], ranges[i][1]);
+        else merged.push(ranges[i]);
+      }
+      // Map folded indices back onto original characters (handling diacritics safely via normalized char length)
+      const chars = Array.from(slice);
+      let out = '';
+      let fCursor = 0;
+      let rIdx = 0;
+      let inMark = false;
+      for (let ci = 0; ci < chars.length; ci++) {
+        const ch = chars[ci];
+        const fLen = fold(ch).length;
+        while (rIdx < merged.length && merged[rIdx][1] <= fCursor) {
+          if (inMark) { out += '</mark>'; inMark = false; }
+          rIdx++;
+        }
+        if (rIdx < merged.length && !inMark && fCursor >= merged[rIdx][0] && fCursor < merged[rIdx][1]) {
+          out += '<mark class="search-hit">';
+          inMark = true;
+        }
+        out += escapeHtml(ch);
+        fCursor += fLen;
+      }
+      if (inMark) out += '</mark>';
+      return out;
+    }
 
-      <h2>We tried sending it to everyone</h2>
-      <p>In a small pilot of 36 pending decisions, we broadcast one verified measurement to every worker. It rescued all seven whose decisions depended on it. It also flipped ten others, who changed course because of a fact that had nothing to do with them. The swarm got worse.</p>
-      <p>In our routing pilot, a keyword router scored 25 of 36. A router told the right recipients in advance scored 26. Keyword matching works when both sides use the same words. It fails when they don't, which is when you needed the connection.</p>
-      <p>The first half of the problem is knowing who a finding is for, including the worker who does not know to ask, and staying quiet for the rest.</p>
+    function renderResults(q) {
+      if (!list || !items) return;
+      const tokens = fold(q).trim().split(/\s+/).filter(Boolean);
+      currentMatches = !tokens.length
+        ? items
+        : items.filter((it) => tokens.every((tok) => it.foldedHay.includes(tok)));
+      activeIdx = 0;
 
-      <h2>The worker kept the bug</h2>
-      <p>A billing worker was shown its own code. The code charged 67 credits for a transaction the ledger priced at 39. It had two chances to fix it. It kept the bug.</p>
-      <p>The finding had arrived. It was about the worker's own output. The worker did not update.</p>
-      <p>Most of what I read about swarms stops at delivery. Raise the retrieval score, widen the window, paste the fact into the prompt. A tendril can be handed the fact that falsifies its next action and still take the action. Getting a finding into an agent's thinking, rather than into its context, is the open part. It is also the part I least want to pretend we have solved.</p>
+      if (statusEl) {
+        statusEl.textContent = !tokens.length
+          ? `${items.length} pieces indexed`
+          : `${currentMatches.length} ${currentMatches.length === 1 ? 'match' : 'matches'}`;
+      }
 
-      <h2>What has to hold</h2>
-      <p>Something has to notice which tendril needs a finding it did not ask for. Something has to withhold that finding from the tendrils it would only disturb. And the tendril that receives it has to be able to change its mind, including about a conclusion it has already started to defend.</p>
-      <p>Under that sits a duller requirement. If a bad claim gets picked up by more than one other agent before anyone checks it, the error spreads faster than you can clean it up. A swarm that reads its own outputs will do this unless influence is gated. An observation is not yet a conclusion, and a conclusion is not yet an instruction. When the evidence behind a conclusion breaks, the conclusion has to break with it.</p>
-      <p>One of the first things I built, for that reason, was <a href="https://github.com/avs-io/agent-memory-contracts">Agent Memory Contracts</a>. It draws a boundary between what was observed, what an agent wants to infer, and what it is allowed to treat as state. The code is public. It is the immune system, not the mind.</p>
-      <p>I also don't believe this works if you throw away the original record. A compression chosen before you know which distinction will matter will throw away the distinction. The raw evidence has to stay, so a later surprise can send you back to it. Our first paper is about that. I'll link it when it is public.</p>
+      if (!currentMatches.length) {
+        list.innerHTML = `<li class="search-empty">No matching coordinates for "${escapeHtml(q)}". Try "infinity", "Raves", "Vedanta", "EVSI", or "cyborg".</li>`;
+        return;
+      }
 
-      <h2>The next run</h2>
-      <p>Hold the model weights fixed. On the next run, does the organism reach the right decision faster, with fewer false alarms and less compute, because of what it lived through?</p>
-      <p>In the early experiments, a router that had accumulated experience did no better than one we reset. "Why swarms don't learn yet" is a claim about a measurement, and so far the measurement says the experience is not yet doing any work.</p>
-      <p>If you are building swarm infrastructure, or decision models for open-ended discovery, and you have hit the same wall, write to me. I would rather compare notes with someone who has the failures.</p>
-      <p class="invite"><a href="mailto:hello@wakingmatter.com">hello@wakingmatter.com</a></p>
+      list.innerHTML = currentMatches
+        .map(
+          (it, idx) => `
+          <li class="search-result-item">
+            <a href="/${it.slug}/" class="search-result-link" data-selected="${idx === 0}">
+              <div class="search-res-top">
+                <span class="search-res-title">${escapeHtml(it.title)}</span>
+                <span class="search-res-meta">${escapeHtml(it.coord)} · ${escapeHtml(it.status)}</span>
+              </div>
+              <p class="search-res-excerpt">${buildSnippet(it, tokens)}</p>
+            </a>
+          </li>`
+        )
+        .join('');
+    }
 
-      <footer class="colophon">
-        <p>First published 18 November 2026. The original is this page. Also sent to <a href="https://adityavikramsingh8.substack.com/p/the-million-tendril-problem">Substack</a>.</p>
-        <p>Also read <a href="https://adityavikramsingh8.substack.com/p/the-universe-is-not-a-machine-its"><em>The Universe Is Not a Machine. It's a Mirror.</em></a></p>
-      </footer>
-    </article>
-  </main>
-</body>
-</html>
+    async function openModal() {
+      if (!modal || !input || modal.dataset.open === 'true') return;
+      lastFocused = document.activeElement;
+      modal.dataset.open = 'true';
+      background.forEach((el) => { el.inert = true; });
+      input.value = '';
+      input.focus();
+      if (!items && statusEl) statusEl.textContent = 'Loading full index...';
+      await ensureIndex();
+      if (modal.dataset.open === 'true') renderResults(input.value);
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.dataset.open = 'false';
+      background.forEach((el) => { el.inert = false; });
+      if (lastFocused && typeof lastFocused.focus === 'function') {
+        lastFocused.focus();
+      }
+    }
+
+    function moveSelection(delta) {
+      if (!currentMatches.length || !list) return;
+      activeIdx = (activeIdx + delta + currentMatches.length) % currentMatches.length;
+      const links = list.querySelectorAll('.search-result-link');
+      links.forEach((a, i) => {
+        a.setAttribute('data-selected', String(i === activeIdx));
+        if (i === activeIdx) a.scrollIntoView({ block: 'nearest' });
+      });
+    }
+
+    document.querySelectorAll('[data-open-search]').forEach((btn) => {
+      btn.addEventListener('click', openModal);
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+    }
+
+    if (input) {
+      input.addEventListener('input', (e) => {
+        renderResults(e.target.value);
+      });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          moveSelection(1);
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          moveSelection(-1);
+        } else if (e.key === 'Enter' && currentMatches[activeIdx]) {
+          e.preventDefault();
+          window.location.href = `/${currentMatches[activeIdx].slug}/`;
+        }
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const isOpen = modal?.getAttribute('data-open') === 'true';
+      if (isOpen && e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+        return;
+      }
+      // Strict keyboard focus trap while modal is open
+      if (isOpen && e.key === 'Tab' && dialog) {
+        const focusables = Array.from(
+          dialog.querySelectorAll('input, button, a[href], [tabindex]:not([tabindex="-1"])')
+        ).filter((el) => el.offsetParent !== null);
+        if (focusables.length) {
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+        return;
+      }
+      const editing = e.target instanceof HTMLElement && (e.target.isContentEditable || e.target.closest('input, textarea, select'));
+      if (!isOpen && !e.defaultPrevented && !editing && (e.key === '/' || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'))) {
+        e.preventDefault();
+        openModal();
+      }
+    });
+  })();
+</script> <script>
+      (function () {
+        const btn = document.getElementById('polarity-toggle');
+        const syncPressed = () => {
+          const isPaper = document.documentElement.getAttribute('data-theme') === 'paper';
+          if (btn) btn.setAttribute('aria-pressed', String(isPaper));
+        };
+        syncPressed();
+        if (btn) {
+          btn.addEventListener('click', () => {
+            const isPaper = document.documentElement.getAttribute('data-theme') === 'paper';
+            if (isPaper) {
+              document.documentElement.removeAttribute('data-theme');
+              try { localStorage.setItem('avs-theme', 'night'); } catch (e) {}
+            } else {
+              document.documentElement.setAttribute('data-theme', 'paper');
+              try { localStorage.setItem('avs-theme', 'paper'); } catch (e) {}
+            }
+            syncPressed();
+          });
+        }
+      })();
+    </script> </body> </html>
